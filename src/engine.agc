@@ -708,7 +708,7 @@ def limit(labels: List[Label]) -> List[Label]
   kept: List[Label] = []
   for label in labels
     break if kept.size >= LABEL_LIMIT
-    if (!kept.any? { |seen| seen.text == label.text })
+    if !kept.any? { |seen| seen.text == label.text }
       kept = kept.push(label)
     end
   end

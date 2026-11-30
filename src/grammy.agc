@@ -1,7 +1,9 @@
 ## grammy: grammars live in `.grammar` files, code that runs them lives in `.agc`.
 ##
+## Dependents import this module as `pkg/grammy/grammy`.
+##
 ## ```ruby
-## import Grammy from "src/grammy"
+## import Grammy from "pkg/grammy/grammy"
 ##
 ## grammar = try Grammy.load("grammars/python.grammar")
 ## tree = try Grammy.run(grammar, "program", source)
