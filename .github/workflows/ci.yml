@@ -24,8 +24,8 @@ jobs:
       - name: Install the pinned Agentica release
         uses: agentica-lang/setup-agentica@v1
         with:
-          version: 0.36.0
-          sha256: 3b8cb2884e60eeabdd32f92fefa7bbe0e76683dc07f0506eb7a9fabef6f9c971 # linux-x86_64
+          version: 0.40.0
+          sha256: e1a2cf86af96533bafa8825b353515a9e465c16b5769a5db7998be464fa1c281 # linux-x86_64
 
       - name: Check
         run: |

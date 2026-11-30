@@ -16,6 +16,17 @@ puts(Grammy.text(tree, source))
 The tree is a plain `Grammy.Node(rule, start, stop, children)`, so user code
 queries it by rule name exactly as pest code queries `Rule`.
 
+## Install
+
+grammy needs Agentica 0.40.0 or later. In your `agentica.toml`:
+
+```toml
+[dependencies]
+grammy = { git = "https://github.com/agentica-lang/agc-grammy", tag = "0.2.0" }
+```
+
+Then `import Grammy from "pkg/grammy/grammy"`.
+
 ## Layout
 
 ```
@@ -266,7 +277,7 @@ make ci          # check + fmt-check + lint + test
 live in `tests/` and `agc-py/tests/`, and `make test` runs them as
 `agentica test --max-steps 2600000 tests agc-py/tests`.
 
-CI runs the same targets: `.github/workflows/ci.yml` installs Agentica 0.36.0 and
+CI runs the same targets: `.github/workflows/ci.yml` installs Agentica 0.40.0 and
 runs `make check`, `fmt-check`, `lint`, `test` and `example` on every pull request
 and every push to `master`.
 

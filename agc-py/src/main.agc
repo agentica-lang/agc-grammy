@@ -60,11 +60,9 @@ def main() -> Void
     ok(_) -> nil
   end
 
-  parsed = (
-    parser()
+  parsed = parser()
     |> OP.parse(split.unwrap!.rest)
     |> OP.run!()
-  )
 
   file = OP.string(parsed, "file")
   options = Options(
