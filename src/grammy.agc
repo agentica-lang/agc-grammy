@@ -1,5 +1,6 @@
-## grammy: grammars live in `.grammar` files, code that runs them lives in `.agc`. Dependents import this module as
-## `pkg/grammy/grammy`.
+## grammy: grammars live in `.grammar` files, code that runs them lives in `.agc`.
+##
+## Dependents import this module as `pkg/grammy/grammy`.
 ##
 ## ```ruby
 ## import Grammy from "pkg/grammy/grammy"
